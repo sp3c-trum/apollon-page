@@ -1,0 +1,19 @@
+name: Pomysły AI
+on:
+  schedule:
+    - cron: "17 6 * * 1" # poniedziałek rano
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  pomysly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - run: node scripts/ai.mjs pomysly
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          AI_MODEL: ${{ vars.AI_MODEL }}

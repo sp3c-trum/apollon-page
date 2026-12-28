@@ -1,0 +1,28 @@
+name: Druga opinia
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+  pull-requests: write
+concurrency:
+  group: opinia-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  opinia:
+    # Tylko gałęzie z tego repo: obce forki nie dostają dostępu do klucza
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+      - run: node scripts/ai.mjs recenzja
+        # Darmowy model bywa niedostępny, więc nie blokuje pracy
+        continue-on-error: true
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}

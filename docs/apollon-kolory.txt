@@ -1,0 +1,51 @@
+APOLLON - KOLORY I WYGLĄD (motyw Ciemny)
+Źródło: DESIGN.md apollona, rozdziały 2-4.
+
+KOLORY PROGRAMU
+
+window_bg     #0E0F11                 tło strony
+sidebar_bg    #0B0C0E, krycie 80%     najciemniejsze tło, np. stopka
+surface       #141518                 karty, panele
+field_bg      #17191C                 pola, najechanie
+raised        #1E2024                 element aktywny, przycisk drugorzędny
+control       #2A2C31                 tory suwaków, ramki plakietek
+border        #1D1F23 lub biały 6-8%  linie i krawędzie
+text          #ECECEF                 tekst główny
+text_strong   #FFFFFF                 najważniejsze elementy
+text_2        #B4B6BD                 tekst drugorzędny
+text_muted    #8B8E96                 podpisy
+accent        #F5A524                 główny przycisk, linki, postęp
+on_accent     #0E0F11                 tekst na akcencie
+glow_2        #6D3FD1                 drugi kolor poświaty
+accent_tint   accent, krycie 10%      delikatne podświetlenie
+scrim         #0E0F11, krycie 35%     przyciemnienie obrazu
+
+ZASADY
+
+- accent i glow_2 to kolory domyślne. W programie zmieniają się razem z okładką.
+- glow_2 służy tylko do poświaty. Ma za mały kontrast na tekst.
+- Tekst na tle strony: text 16:1, text_2 9:1, text_muted 6:1, accent 9:1.
+- Każdy nowy akcent musi mieć co najmniej 4,5:1 na window_bg i z on_accent.
+- Poza poświatą i okładkami strona zostaje neutralna, bez innych kolorów.
+
+TYPOGRAFIA
+
+- Krój: Inter (licencja OFL), zapas: "Segoe UI Variable", "Segoe UI", sans-serif.
+- Pliki fontu trzymaj w repo strony, bez zewnętrznych serwerów.
+- Duże nagłówki: grubość 700, odstęp liter od -0.02em do -0.035em.
+- Tekst: 400, interlinia 1.5. Czasy i liczby: cyfry równej szerokości.
+
+ODSTĘPY
+
+- Siatka 4 px: 4, 8, 12, 16, 20, 24, 32, 40. Większe odstępy między sekcjami
+  są w porządku, jeśli to wielokrotności 8.
+
+POŚWIATA NA STRONIE (propozycja, tych par nie ma w programie)
+
+Pary kolorów dla przykładowych okładek SVG: akcent + drugi kolor poświaty.
+
+bursztyn   #F5A524 + #6D3FD1   (domyślna, jak w programie)
+morska     #3CC8B4 + #2457C5
+róż        #F2708F + #5B3BC4
+niebo      #6AA8FF + #7A3FD1
+zieleń     #8CCB5E + #1F7A8C

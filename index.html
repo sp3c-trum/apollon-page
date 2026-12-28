@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Opis projektu w jednym zdaniu." />
+    <link rel="icon" href="/ikona.svg" type="image/svg+xml" />
+    <title>Mój projekt</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Mój projekt</h1>
+      <p>Wersja startowa działa. Uruchom w Claude Code komendę <code>/start</code>.</p>
+      <label for="minuty">Minuty</label>
+      <input id="minuty" type="number" min="0" value="90" />
+      <output id="wynik" for="minuty"></output>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
