@@ -1,6 +1,10 @@
-# Mój projekt
+# apollon – strona
 
-Jedno zdanie: co to robi i dla kogo.
+Strona apollona, darmowego i lekkiego odtwarzacza lokalnej muzyki FLAC/MP3 na Windows
+(C, GTK4, licencja MIT). Dla osób z własną kolekcją muzyki, zmęczonych ciężkimi aplikacjami.
+
+Strona jest po angielsku, bez frameworka, ciasteczek i zewnętrznych skryptów.
+Wymagania: [docs/SPEC.md](docs/SPEC.md).
 
 ## Uruchomienie
 
