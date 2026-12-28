@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - run: node scripts/ai.mjs pomysly
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
